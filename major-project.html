@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3D CAREER</title>
+  <link rel="stylesheet" href="css/major-project.css" />
+  <link rel="stylesheet" href="css/untitled-3.css">
+</head>
+<body>
+
+  <!-- ===================== TOP BAR (fixed) ===================== -->
+  <header class="navbar">
+    <div class="logo">3D CAREER</div>
+    <nav class="menu">
+      <a href="/Login.html" class="navLogin">Login</a>
+      <a href="/Login.html" class="navRegister">Register</a>
+    </nav>
+  </header>
+
+  <!-- ===================== GLOWING DIVIDER (fixed) ===================== -->
+  <div class="glow-line"></div>
+
+  <!-- ===================== HERO: VIDEO BACKGROUND + LOGIN/REGISTER ===================== -->
+  <!-- Note: video + form are visually "attached" in this hero section -->
+  <section class="hero-section">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="background.mp4" type="video/mp4" />
+    </video>
+
+    <div class="login-container" id="authBox">
+      <!-- Title changes via JS to "Login" or "Register" -->
+      <h2 id="formTitle">Login</h2>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="form active">
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="Enter your password" required />
+        </div>
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="form">
+        <div class="input-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter your name" required />
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" placeholder="Create a password" required />
+        </div>
+        <button type="submit" class="btn">Register</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== SPACER: BLACK GAP AFTER VIDEO ===================== -->
+  <div class="gap-section"></div>
+
+  <!-- ===================== OUR PROJECTS (LEFT-ALIGNED, HORIZONTAL SCROLL) ===================== -->
+  <section class="projects-section">
+    <h2 class="projects-title">Our Projects</h2>
+    <!-- Left-aligned scroller; no arrows; videos loop; controls hidden -->
+    <div class="projects-container">
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="iron-nano.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="iron-man-vid.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="loki.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="assets/project4.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="porche.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="pool-cast.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="project-card">
+        <video autoplay muted loop playsinline preload="auto">
+          <source src="D-shang.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <!-- Smaller "Show All" at the end, semi-transparent, rounded -->
+      <button class="show-all" type="button">→ Show All</button>
+    </div>
+  </section>
+
+<div class="box-container">
+  <div class="box">
+  <div class="card card-1">
+      <h2>FREE YT PLAYLISTS</h2>
+      <ul>
+        <li>well organised YT tutorials playlistas</li>
+        <li>arranged according to your Level (beginner to pro) </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>ROADMAP</h2>
+      <ul>
+        <li>well organised YT tutorials playlistas</li>
+        <li>arranged according to your Level (beginner to pro) </li>
+      </ul>
+    </div>
+
+     <div class="card card-3">
+      <h2>ROADMAP</h2>
+      <ul>
+        <li>well organised YT tutorials playlistas</li>
+        <li>arranged according to your Level (beginner to pro) </li>
+      </ul>
+    </div>
+  </div>
+  <div class="Two-card">
+    <div class="card card-4">
+      <h2>FREE YT PLAYLISTS</h2>
+      <ul>
+        <li>well organised YT tutorials playlistas</li>
+        <li>arranged according to your Level (beginner to pro) </li>
+      </ul>
+    </div>
+    <div class="card card-5">
+      <h2>ROADMAP</h2>
+      <ul>
+        <li>well organised YT tutorials playlistas</li>
+        <li>arranged according to your Level (beginner to pro) </li>
+      </ul>
+    </div>
+  </div>  
+</div>  
+   
+
+
+  <!-- ===================== CONTACT US (WHITE BACKGROUND ONLY HERE) ===================== -->
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p><strong>Email:</strong> support@mywebsite.com</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Address:</strong> 123 Creative Street, Meerut, India</p>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn contact-btn">Send</button>
+    </form>
+  </section>
+
+  <script src="javascript/major-project.js"></script>
+</body>
+</html>
